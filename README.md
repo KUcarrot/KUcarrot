@@ -1,6 +1,6 @@
 # Hi, I'm Donggeun
 
-![Career journey: 2018.03 Korea University Undergraduate → 2023.08–11 Hyundai Card Associate, PLCC → 2024.09 Korea University Graduate School → 2026.11 WESOB AX Intern → TBA KHNP AI Intern (TBA)](./assets/journey-banner.svg)
+![Career journey: 2018.03 ~ 2024.02 Korea University Undergraduate → 2023.08 ~ 2023.11 Hyundai Card Associate, PLCC → 2024.09 ~ 2027.02 Korea University Graduate School → 2026.11 ~ 2026.12 WESOB AX Intern → 2026.12 ~ KHNP AI Intern](./assets/journey-banner.svg)
 
 **Master of Statistics in Big Data Science** | Korea University (CDS Lab)
 
@@ -10,9 +10,9 @@ I study AI methods for learning from imbalanced data, with a particular interest
 
 ## Experience
 
-- **Korea Hydro & Nuclear Power (KHNP)** | AI Intern (TBA)
-- **WESOB** | AX Intern (2026)
-- **Hyundai Card** | Associate, PLCC (2023)
+- **Korea Hydro & Nuclear Power (KHNP)** | AI Intern (2026.12 ~ ing)
+- **WESOB** | AX Intern (2026.11 ~ 2026.12)
+- **Hyundai Card** | Associate, PLCC (2023.08 ~ 2023.11)
 
 ## Tech Stack
 

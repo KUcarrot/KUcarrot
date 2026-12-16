@@ -4,29 +4,29 @@
   "duration": 24,
   "stops": [
     {
-      "id": "undergraduate", "date": "2018.03",
+      "id": "undergraduate", "date": "2018.03 ~ 2024.02",
       "name": "Korea University", "role": "Undergraduate",
       "building": "campus", "x": 144, "pause": [1.8, 3.6], "status": "past"
     },
     {
-      "id": "hyundai-card", "date": "2023.08–11",
+      "id": "hyundai-card", "date": "2023.08 ~ 2023.11",
       "name": "Hyundai Card", "role": "Associate, PLCC",
       "building": "office", "x": 432, "pause": [5.8, 7.6], "status": "past"
     },
     {
-      "id": "graduate-school", "date": "2024.09",
+      "id": "graduate-school", "date": "2024.09 ~ 2027.02",
       "name": "Korea University", "role": "Graduate School",
       "building": "observatory", "x": 720, "pause": [9.8, 11.6], "status": "started"
     },
     {
-      "id": "wesob", "date": "2026.11",
+      "id": "wesob", "date": "2026.11 ~ 2026.12",
       "name": "WESOB", "role": "AX Intern",
-      "building": "studio", "x": 1008, "pause": [13.8, 15.6], "status": "started"
+      "building": "studio", "x": 1008, "pause": [13.8, 15.6], "status": "past"
     },
     {
-      "id": "khnp", "date": "TBA",
-      "name": "KHNP", "role": "AI Intern (TBA)",
-      "building": "energy", "x": 1296, "pause": [17.8, 19.8], "status": "planned"
+      "id": "khnp", "date": "2026.12 ~",
+      "name": "KHNP", "role": "AI Intern",
+      "building": "energy", "x": 1296, "pause": [17.8, 19.8], "status": "started"
     }
   ]
 }

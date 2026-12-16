@@ -400,7 +400,7 @@ def highlight(data, stop):
     opacity = animate(data, "opacity", [(0,0),(start-.18,0),(start+.12,1),
                                         (end-.12,1),(end+.18,0),(data["duration"],0)])
     s = box(-103,342,206,70,15,"none","#ffac21",5)
-    s += use("spark",-71,334,1.25) + use("spark",71,334,1.25)
+    s += use("spark",-108,334,1.25) + use("spark",108,334,1.25)
     return f'<g class="highlight" opacity="0">{opacity}{s}</g>'
 
 
@@ -415,7 +415,7 @@ def draw_sign(data, stop):
     for x in (-93,93):
         s += dot(x,378,3,"#ba8852") + dot(x-1,377,1,"#ffe6a2")
     s += highlight(data,stop)
-    s += box(-58,323,116,29,14,("#446781" if planned else "#346451"),CREAM,3)
+    s += box(-94,323,188,29,14,("#446781" if planned else "#346451"),CREAM,3)
     s += label(0,343,stop["date"],17,700,WHITE)
     s += label(0,375,stop["name"],21,750)
     s += label(0,398,stop["role"],18,600)

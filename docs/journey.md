@@ -26,7 +26,7 @@ python scripts/build_journey.py
 
 `data/journey.json`의 `stops` 배열은 시간순이다. `date`, `name`, `role`은 날짜와 간판 두 줄에 대응한다. `x`는 건물과 간판의 가로 중심 좌표이며 `pause`는 도착 시각과 출발 시각을 초 단위로 나타낸다. 마지막 2초는 퇴장 후 다음 회차를 준비하는 시간이다.
 
-한수원 입사일이 확정되면 `id`가 `khnp`인 항목에서 `date`와 `role`을 수정하고 `status`를 `planned`에서 `started`로 바꾼다. 재생성하면 파란 점선이 사라진다. README의 Experience는 최신순으로 직접 수정한다.
+기간은 `YYYY.MM ~ YYYY.MM` 형식으로 적는다. 종료일이 정해지지 않았다면 한수원처럼 `YYYY.MM ~`로 표시한다. `status`가 `planned`인 항목에만 파란 점선이 나타난다. README의 Experience는 최신순으로 직접 수정한다.
 
 건물의 형태는 `scripts/build_journey.py`의 `BUILDINGS`에 연결된 함수에서 수정한다. 보행과 정지는 `build_animation`, 간판 강조는 `highlight`에서 같은 시간표를 사용한다. 최종 파일을 직접 편집하면 다음 실행 때 변경 사항이 사라진다.
 
@@ -40,9 +40,9 @@ Windows에서 Python 3.10.6, Pillow 9.2.0, Playwright 1.66.0, Chrome 158로 확�
 
 | 파일 | 크기 | 확인 결과 |
 |---|---:|---|
-| `journey-banner.svg` | 137,730 B | 1440 × 420, XML 파싱 성공, 외부 참조와 스크립트 없음 |
-| `journey-banner-static.png` | 282,296 B | 1440 × 420, 건물과 간판 다섯 개 표시 |
-| `journey-banner.gif` | 667,198 B | 1200 × 350, 24초, 174프레임, 무한 반복 |
+| `journey-banner.svg` | 137,686 B | 1440 × 420, XML 파싱 성공, 외부 참조와 스크립트 없음 |
+| `journey-banner-static.png` | 274,659 B | 1440 × 420, 건물과 간판 다섯 개 표시 |
+| `journey-banner.gif` | 691,977 B | 1200 × 350, 24초, 174프레임, 무한 반복 |
 
 GIF는 SVG를 80ms 간격으로 렌더링해 움직이는 동안 초당 12.5프레임을 표시한다. 같은 정지 장면은 표시 시간을 합쳤다. 다섯 곳의 정지 위치와 간판 강조, 보행 중 팔과 다리의 움직임, 시작과 끝 프레임의 일치를 확인했다.
 
