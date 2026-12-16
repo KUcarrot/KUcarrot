@@ -1,10 +1,10 @@
 # Hi, I'm Donggeun
 
-![Career journey: 2018.03 Korea University Undergraduate → 2023.08–11 Hyundai Card Associate, PLCC → 2024.09 Korea University Graduate School → 2026.11 WESOB AX Intern → TBA KHNP AI Intern (TBA)](./assets/journey-banner.gif)
+![Career journey: 2018.03 Korea University Undergraduate → 2023.08–11 Hyundai Card Associate, PLCC → 2024.09 Korea University Graduate School → 2026.11 WESOB AX Intern → TBA KHNP AI Intern (TBA)](./assets/journey-banner.svg)
 
-[Static version](./assets/journey-banner-static.png)
+**Master of Statistics in Big Data Science** | Korea University (CDS Lab)
 
-I'm pursuing a Master of Statistics in Big Data Science at Korea University (CDS Lab). I study AI methods for learning from imbalanced data, with a particular interest in how synthetic data generation can help models recognize rare cases.
+I study AI methods for learning from imbalanced data, with a particular interest in how synthetic data generation can help models recognize rare cases.
 
 [Notion](https://www.notion.so/kucarrot/About-me-369838db74794ef1bf596a34ffb09f73) | [Email](mailto:kdk2566@naver.com)
 
