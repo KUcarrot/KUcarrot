@@ -1,0 +1,32 @@
+{
+  "title": "Donggeun’s Journey",
+  "subtitle": "AI Methodologies | Imbalance Data | Synthetic Data Generation",
+  "duration": 24,
+  "stops": [
+    {
+      "id": "undergraduate", "date": "2018.03",
+      "name": "Korea University", "role": "Undergraduate",
+      "building": "campus", "x": 144, "pause": [1.8, 3.6], "status": "past"
+    },
+    {
+      "id": "hyundai-card", "date": "2023.08–11",
+      "name": "Hyundai Card", "role": "Associate, PLCC",
+      "building": "office", "x": 432, "pause": [5.8, 7.6], "status": "past"
+    },
+    {
+      "id": "graduate-school", "date": "2024.09",
+      "name": "Korea University", "role": "Graduate School",
+      "building": "observatory", "x": 720, "pause": [9.8, 11.6], "status": "started"
+    },
+    {
+      "id": "wesob", "date": "2026.11",
+      "name": "WESOB", "role": "AX Intern",
+      "building": "studio", "x": 1008, "pause": [13.8, 15.6], "status": "started"
+    },
+    {
+      "id": "khnp", "date": "TBA",
+      "name": "KHNP", "role": "AI Intern (TBA)",
+      "building": "energy", "x": 1296, "pause": [17.8, 19.8], "status": "planned"
+    }
+  ]
+}

@@ -1,32 +1,33 @@
-# Donggeun Kim
+# Hi, I'm Donggeun
 
-Master of Statistics Student, Korea University (CDS Lab)
+![Career journey: 2018.03 Korea University Undergraduate → 2023.08–11 Hyundai Card Associate, PLCC → 2024.09 Korea University Graduate School → 2026.11 WESOB AX Intern → TBA KHNP AI Intern (TBA)](./assets/journey-banner.gif)
 
-Research Interests: Machine Learning, Tabular Data,
-Synthetic Data Generation, Financial AI
+[Static version](./assets/journey-banner-static.png)
+
+I'm pursuing a Master of Statistics in Big Data Science at Korea University (CDS Lab). I study AI methods for learning from imbalanced data, with a particular interest in how synthetic data generation can help models recognize rare cases.
 
 [Notion](https://www.notion.so/kucarrot/About-me-369838db74794ef1bf596a34ffb09f73) | [Email](mailto:kdk2566@naver.com)
 
 ## Experience
 
-- Korea Hydro & Nuclear Power (KHNP) | AI Intern (TBA)
-- WESOB | AX Intern (2026)
-- Hyundai Card | Associate, PLCC (2023)
+- **Korea Hydro & Nuclear Power (KHNP)** | AI Intern (TBA)
+- **WESOB** | AX Intern (2026)
+- **Hyundai Card** | Associate, PLCC (2023)
 
-## Skills
+## Tech Stack
 
-- Languages: Python, SQL, R, SAS
-- AI/ML: PyTorch, Scikit-learn, Hugging Face
-- Data: NumPy, Pandas
-- LLM: RAG, LangGraph, AI Agents
+- **Languages:** Python, SQL, R, SAS
+- **AI/ML:** PyTorch, scikit-learn, Hugging Face
+- **Data:** NumPy, pandas
+- **LLM:** RAG, LangGraph, AI Agents
 
-## Projects
+## Selected Projects
 
 | Project | Description |
 |---|---|
 | [Fransol AI Agent](https://github.com/KUcarrot/fransol-agent) | AI agent for franchise management |
 | [Lead Collector](https://github.com/KUcarrot/lead-collector) | Automated business lead collection |
-| [2025 SCPC AI Challenge](https://github.com/KUcarrot/2025-Samsung-Collegiate-Programming-Challenge-AI) | Multimodal VQA model, 3rd Prize |
+| [2025 SCPC AI Challenge](https://github.com/KUcarrot/2025-Samsung-Collegiate-Programming-Challenge-AI) | Multimodal VQA model, 3rd Prize (August 2025) |
 
 ## Publications
 
