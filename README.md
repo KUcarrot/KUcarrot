@@ -10,7 +10,6 @@ I study AI methods for learning from imbalanced data, with a particular interest
 
 ## Experience
 
-- **Korea Hydro & Nuclear Power (KHNP)** | AI Intern (2026.12 ~ ing)
 - **WESOB** | AX Intern (2026.11 ~ 2026.12)
 - **Hyundai Card** | Associate, PLCC (2023.08 ~ 2023.11)
 
